@@ -4,6 +4,7 @@
 - **Complexity:** Time $O(n)$ | Space $O(\min(n, m))$
 - **Note:** Shrink window from `l` while `H.contains(s.charAt(r))`.
 
+
 ```java
 class Solution {
     public int lengthOfLongestSubstring(String s) {
